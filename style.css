@@ -1,0 +1,66 @@
+body {
+    background-color: #1e1e2f;
+    font-family: Arial, sans-serif;
+}
+
+.container-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    height: 100%;
+}
+
+.resume-preview {
+    padding: 30px;
+    border-radius: 10px;
+    min-height: 350px;
+    transition: 0.3s ease;
+}
+
+.theme1 {
+    background-color: #ffffff;
+    color: #2c3e50;
+    border-left: 8px solid #0d6efd;
+}
+
+.theme2 {
+    background-color: #1e1e2f;
+    color: #ffffff;
+    border-left: 8px solid #ffc107;
+}
+
+.badge {
+    margin: 5px 5px 0 0;
+}
+
+.error-popup {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #dc3545;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 6px;
+    display: none;
+    font-weight: bold;
+    z-index: 9999;
+}
+
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    #printSection, #printSection * {
+        visibility: visible;
+    }
+
+    #printSection {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+    }
+}
